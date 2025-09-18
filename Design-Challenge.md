@@ -10,7 +10,7 @@ Opdracht: Ontwerp een gebruiksvriendelijke interface voor de Nebula Xplore data-
 
 ## Resources
 ### Design
-[SRON website](https://www.sron.nl/en/missions/in-development/missies-in-development-nebula-xplorer/) 
+[Nebula - Xplorer missie webpagina](https://www.sron.nl/en/missions/in-development/missies-in-development-nebula-xplorer/) 
 
 ### Content
 [Content](...) - work in progress
