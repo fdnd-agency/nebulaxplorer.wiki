@@ -14,7 +14,7 @@ Opdracht: Ontwerp een wetenschappelijke site, gebaseerd op de style guide van SR
 
 ## Resources
 ### Design
-[Nebula - Xplorer missie webpagina](https://www.sron.nl/en/missions/in-development/missies-in-development-nebula-xplorer/) 
+[Nebula - Xplorer missie webpagina](https://www.sron.nl/missies/in-development/missies-in-development-nebula-xplorer/) 
 
 ### Content
 [Content](...) - work in progress
