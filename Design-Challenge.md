@@ -12,7 +12,10 @@ Opdracht: Ontwerp een wetenschappelijke site, gebaseerd op de style guide van SR
 - educatieve en industriële partners de kans geeft zich te profileren 
 - studenten met elkaar in contact laten blijven
 
+[Project board](https://github.com/orgs/fdnd-agency/projects/78/)
+
 ## Resources
+
 ### Design
 [Nebula - Xplorer missie webpagina](https://www.sron.nl/missies/in-development/missies-in-development-nebula-xplorer/) 
 
