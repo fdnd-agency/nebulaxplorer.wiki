@@ -26,9 +26,10 @@ Opdracht: Ontwerp een wetenschappelijke site, gebaseerd op de style guide van SR
 
 **Sprint 14: Lose Your Head**  
 
-|  |  |  | 
-| :--------------- | :--------------- | :--------------- |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
+* Renzo
+* Stella
+* Marcin
+
+[repository](https://github.com/fdnd-agency/nebulaxplorer)   
+[live site](...) 
 
