@@ -29,6 +29,7 @@ Opdracht: Ontwerp een wetenschappelijke site, gebaseerd op de style guide van SR
 * Renzo
 * Stella
 * Marcin
+* Halima
 
 [repository](https://github.com/fdnd-agency/nebulaxplorer)   
 [live site](...) 
