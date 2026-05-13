@@ -115,13 +115,27 @@ Github workflows (prettier)
 
 ## Sprint 6
 ### Waar waren we tevreden over deze sprint?
-- 
+- Melissa heeft haar pagina afgekregen en gemerged, en hulp gekregen met haar bewijslast.
+- Iris is productief geweest en is blij dat we weer bijna bij zijn met de pull requests.
+- Abeer is tevreden dat ze de mission goals heeft afgemaakt en bijna klaar is met de scroll rocket.
 
 ### Hebben we onze voornemens van vorige retrospect opgepakt?
+- Melissa is begonnen met haar eigen bewijslast hogere prioriteit te geven, maar dat kan nog meer/beter.
+- We hebben nog niets getest, danwel geautomatiseerd of user.
+- Iris heeft succesvol een github workflow toegevoegd die de code lint bij pull requests 😊
+- We hebben consistente dagelijkse stand-ups gedaan en bij elkaar gecheckt of er obstakels zijn.
+- We hebben tijd limiteren aan Pull Requests vervolgd en zijn blij met de resultaten.
 
 ### Wat kon beter deze sprint?
+- Sneller pull requests reviewen. 
+- We zouden elkaars bewijslast kunnen reviewen. 
 
 ### Wat voor concrete dingen kunnen we aankomende sprint gaan doen?
+- S'ochtends gelijk even korte stand-up doen ipv te wachten tot 11 uur.
+- We kijken na elke stand-up even naar de pull requests en assignen deze eventueel.
+- Vrijdagmiddag vragen we elkaar feedback over onze bewijslast.
+- User testing en/of geautomatiseerde tests.
+- Melissa gaat kijken of het handig is om vaste tijden in te plannen voor haar eigen bewijslast.
 
 -----
 
