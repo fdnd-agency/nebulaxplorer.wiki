@@ -1,0 +1,130 @@
+## Sprint 1
+### Set the stage: Sprint in 3 woorden 
+Melissa: productief leerzaam snel 
+Iris: productief gezellig verbetering (van wat er was) 
+
+### Gather data: Positive n true 
+- Waar zijn we blij mee? Samenwerking, Leerzaamheid, Footer
+- Hoe verpesten we volgende sprint? Alleen thuis werken. Niet meer met client overleggen. Migreren naar andere programmeertaal 
+- DOR: Titel van user story moet een korte titel zijn, niet de hele story. Start: cupasoup, user reviews Stop: ziek zijn, paniekaanvallen hebben. Continue: naar sron toegaan op vrijdag, More: issues pokeren, wandelen Less:
+
+-----
+
+## Sprint 2
+### Surprise! ([[#136](https://retromat.org/en/?id=136)](https://retromat.org/en/?id=136))
+- Mijn kaartje representeert hoe ik afgelopen sprint meerdere rollen op mij hebt genomen en mezelf flexibel heb ingezet.
+
+### 4 Ls - Loved, Learned, Lacked, Longed for ([[#78](https://retromat.org/en/?id=78)](https://retromat.org/en/?id=78))
+- What I Loved
+Melissa: hoeft niet meer te mentoren.
+Iris: felt like I had a big impact on the website
+- What I Learned
+Melissa: Directus
+Iris: single page view transitions, subgrid
+- What I Lacked
+Melissa: productiviteit, kennis
+Iris: a clear focus
+- What I Longed For
+Melissa: genoeg slaap
+Iris: snellere antwoorden van opdrachtgever, snellere pull request reviews
+
+We herkennen ons allebei in de ietwat moeizame communicatie met de opdrachtgever.
+
+### Perfection Game ([[#20](https://retromat.org/en/?id=20)](https://retromat.org/en/?id=20))
+**Melissa**
+Rating: 3/10
+Actions: Docenten eerder om hulp vragen, op tijd naar bed gaan, 
+
+**Iris**
+Rating: 7/10
+Actions: beter gestructureerde communicatie met de opdrachtgever. Snellere PR reviews. Meer regelmatige standups. 
+
+### Vorige retrospect
+Nog steeds starten met: 
+- user reviews/testing
+Nog steeds stoppen met: 
+- ziek zijn en paniekaanvallen hebben
+Doorgaan met: 
+- naar SRON toegaan: nog steeds gelukkig mee. 
+- Meer issues pokeren: is gelukt. 
+- Wandelen: is gelukt. 
+- cup-a-soup: bevalt zeer.
+
+### Wat zijn concrete dingen die we deze sprint kunnen gaan doen?
+- Beter gestructureerde sprint reviews/opdrachtgever communicatie. Vragen voorbereiden + bespreken wat we gaan doen. Feedback vragen op individuele onderdelen.
+- Samen standups doen ook als Clarice en Nayome er niet zijn. Daardoor kunnen we hopelijk ook eerder obstakels identificeren. 
+- Meer pauzes inlassen?
+
+-----
+
+## Sprint 3
+### contributing.md & de vorige retrospect
+- contributing.md is goed en zijn we tevreden over
+- sprint review was wel voorbereid maar niet echt doorgezet :(
+- poging 2 om dagelijks standup te doen.
+### Team Canvas
+- Aandacht besteden aan persoonlijke doelen en weaknesses
+### Waar waren we tevreden over deze sprint?
+- Het resultaat van de Hackathon :)
+- Fetch gefixt van de team overzichtspagina
+- Productieve sprint gehad (Iris)
+### Wat kon beter deze sprint?
+- Iets sneller naar PRs kijken (misschien kleinere PRs?)
+- Minder duizeligheid :)
+- Meer soep 🍲
+### Wat zijn concrete dingen die we deze sprint kunnen gaan doen?
+- Probeer limiet 10 minuten voor PRs?
+- Dagelijkse standups, ook via Teams, wel serieus nemen 😅
+- Testing? user testing en playwright (?) testing?
+- Github workflows (prettier)
+
+-----
+
+## Sprint 4
+### Waar waren we tevreden over deze sprint?
+- Melissa heeft haar teampagina afkregen
+- We hebben zo'n beetje alle content afgekregen
+- Hackathon ging super goed
+- Veel feedback en suggesties van opdrachtgever gekregen
+- Er is voortgang in de Wordpress (soort van)
+
+### Hebben we onze voornemens van vorige retrospect opgepakt?
+ Probeer limiet 10 minuten voor PRs?
+ - Opgepakt. Dat ging best prima. 
+
+Dagelijkse standups, ook via Teams, wel serieus nemen 😅
+- Opgepakt. Ging goed! Iris heeft Melissa niet gevraagd of ze nog tegen problemen aanliep :(
+
+Testing? user testing en playwright (?) testing?
+- Niet opgepakt. Volgende sprint een volgende poging doen.
+
+Github workflows (prettier)
+- Niet opgepakt. Volgende sprint een volgende poging doen. 
+
+### Wat kon beter deze sprint?
+- Melissa had liever meer aan haar productvergelijking gewerkt. 
+
+### Wat voor concrete dingen kunnen we aankomende sprint gaan doen?
+- Melissa gaat haar eigen bewijslast hogere prioriteit geven.
+- Testing, danwel user testing of playwright o.i.d. testing
+- Github workflows (prettier)
+- Vervolg met consistente dagelijkse standups en bij elkaar checken of we obstakels hebben
+- Vervolg met tijd aan PRs limiteren, wellicht met timer
+
+-----
+
+## Sprint 6
+### Waar waren we tevreden over deze sprint?
+- 
+
+### Hebben we onze voornemens van vorige retrospect opgepakt?
+
+### Wat kon beter deze sprint?
+
+### Wat voor concrete dingen kunnen we aankomende sprint gaan doen?
+
+-----
+
+## Sprint 7
+
+-----
