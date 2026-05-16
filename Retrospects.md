@@ -1,12 +1,18 @@
 ## Sprint 1
 ### Set the stage: Sprint in 3 woorden 
-Melissa: productief leerzaam snel 
-Iris: productief gezellig verbetering (van wat er was) 
+- Melissa: productief, leerzaam, snel 
+- Iris: productief, gezellig, verbetering (van wat er was) 
 
 ### Gather data: Positive n true 
-- Waar zijn we blij mee? Samenwerking, Leerzaamheid, Footer
-- Hoe verpesten we volgende sprint? Alleen thuis werken. Niet meer met client overleggen. Migreren naar andere programmeertaal 
-- DOR: Titel van user story moet een korte titel zijn, niet de hele story. Start: cupasoup, user reviews Stop: ziek zijn, paniekaanvallen hebben. Continue: naar sron toegaan op vrijdag, More: issues pokeren, wandelen Less:
+- **Waar zijn we blij mee?** Samenwerking, Leerzaamheid, Footer
+- **Hoe verpesten we volgende sprint?** Alleen thuis werken. Niet meer met client overleggen. Migreren naar andere programmeertaal 
+
+### Start, continue, more, less
+- DOR: Titel van user story moet een korte titel zijn, niet de hele story. 
+- Start: cupasoup, user reviews Stop: ziek zijn, paniekaanvallen hebben. 
+- Continue: naar sron toegaan op vrijdag
+- More: issues pokeren, wandelen 
+- Less:
 
 -----
 
@@ -16,28 +22,28 @@ Iris: productief gezellig verbetering (van wat er was)
 
 ### 4 Ls - Loved, Learned, Lacked, Longed for ([[#78](https://retromat.org/en/?id=78)](https://retromat.org/en/?id=78))
 - What I Loved
-Melissa: hoeft niet meer te mentoren.
-Iris: felt like I had a big impact on the website
+- - Melissa: hoeft niet meer te mentoren.
+- - Iris: felt like I had a big impact on the website
 - What I Learned
-Melissa: Directus
-Iris: single page view transitions, subgrid
+- - Melissa: Directus
+- - Iris: single page view transitions, subgrid
 - What I Lacked
-Melissa: productiviteit, kennis
-Iris: a clear focus
+- - Melissa: productiviteit, kennis
+- - Iris: a clear focus
 - What I Longed For
-Melissa: genoeg slaap
-Iris: snellere antwoorden van opdrachtgever, snellere pull request reviews
+- - Melissa: genoeg slaap
+- - Iris: snellere antwoorden van opdrachtgever, snellere pull request reviews
 
 We herkennen ons allebei in de ietwat moeizame communicatie met de opdrachtgever.
 
 ### Perfection Game ([[#20](https://retromat.org/en/?id=20)](https://retromat.org/en/?id=20))
 **Melissa**
-Rating: 3/10
-Actions: Docenten eerder om hulp vragen, op tijd naar bed gaan, 
+- Rating: 3/10
+- Actions: Docenten eerder om hulp vragen, op tijd naar bed gaan, 
 
 **Iris**
-Rating: 7/10
-Actions: beter gestructureerde communicatie met de opdrachtgever. Snellere PR reviews. Meer regelmatige standups. 
+- Rating: 7/10
+- Actions: beter gestructureerde communicatie met de opdrachtgever. Snellere PR reviews. Meer regelmatige standups. 
 
 ### Vorige retrospect
 Nog steeds starten met: 
