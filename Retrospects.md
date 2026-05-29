@@ -1,4 +1,4 @@
-## Sprint 1
+# Sprint 1
 ### Set the stage: Sprint in 3 woorden 
 - Melissa: productief, leerzaam, snel 
 - Iris: productief, gezellig, verbetering (van wat er was) 
@@ -16,7 +16,7 @@
 
 -----
 
-## Sprint 2
+# Sprint 2
 ### Surprise! ([[#136](https://retromat.org/en/?id=136)](https://retromat.org/en/?id=136))
 - Mijn kaartje representeert hoe ik afgelopen sprint meerdere rollen op mij hebt genomen en mezelf flexibel heb ingezet.
 
@@ -63,7 +63,7 @@ Doorgaan met:
 
 -----
 
-## Sprint 3
+# Sprint 3
 ### contributing.md & de vorige retrospect
 - contributing.md is goed en zijn we tevreden over
 - sprint review was wel voorbereid maar niet echt doorgezet :(
@@ -86,7 +86,7 @@ Doorgaan met:
 
 -----
 
-## Sprint 4
+# Sprint 4
 ### Waar waren we tevreden over deze sprint?
 - Melissa heeft haar teampagina afkregen
 - We hebben zo'n beetje alle content afgekregen
@@ -119,7 +119,7 @@ Github workflows (prettier)
 
 -----
 
-## Sprint 6
+# Sprint 6
 ### Waar waren we tevreden over deze sprint?
 - Melissa heeft haar pagina afgekregen en gemerged, en hulp gekregen met haar bewijslast.
 - Iris is productief geweest en is blij dat we weer bijna bij zijn met de pull requests.
@@ -145,6 +145,35 @@ Github workflows (prettier)
 
 -----
 
-## Sprint 7
+# Sprint 7
+
+### Wat hebben we bereikt deze sprint?
+- Melissa: een progressive enhancement gemaakt, en de eerste versie van haar logboek afgemaakt
+- Abeer: scroll rocket met view transitions, en design gemaakt voor tekst mission. Eigen project met Supabase.
+- Iris: verder gewerkt aan mission timeline, banner images vervangen en attribution erbij, naamgeving geupdate in codebase en scientific testimonial gereworkt.
+
+### Waar waren we tevreden over deze sprint?
+- Melissa: Zeer goede voortgang met portfolio. Iets geleerd en iets relevants voor portfolio gedaan.
+- Abeer: Blij met positieve feedback van opdrachtgever en over Supabase.
+- Iris: Eindelijk iets met Github Workflows gedaan.
+
+### Hebben we onze voornemens van vorige retrospect opgepakt?
+- **S'ochtends gelijk even korte stand-up doen ipv te wachten tot 11 uur**: één of twee keer gedaan. Positief ontvangen, willen we mee verder gaan.
+- **We kijken na elke stand-up even naar de pull requests en assignen deze eventueel:** nog niet gedaan. Nog een keer proberen. We schrijven het deze keer op het bord!
+- **Vrijdagmiddag vragen we elkaar feedback over onze bewijslast:** de enige vrijdagmiddag die voorbij is gegaan was ontzettend druk. Ook nog niet genoeg bewijslast om feedback over te vragen. We proberen het volgende week nog eens.
+- **User testing en/of geautomatiseerde tests:** gaan we volgende week doen. Iris gaat na de retrospect er direct een issue van aanmaken zodat we het niet vergeten.
+- **Melissa gaat kijken of het handig is om vaste tijden in te plannen voor haar eigen bewijslast**: Melissa heeft enkel aan haar eigen bewijslast gewerkt.
+
+### Wat kon beter deze sprint?
+- We hadden ons beter aan onze voornemens van vorige sprint kunnen houden.
+- Pull Requests moeten echt sneller. Vaste tijd ervoor inplannen?
+
+### Wat voor concrete dingen kunnen we aankomende sprint gaan doen?
+- Onze voornemens op het whiteboard in de studio opschrijven.
+- User testing. Daarvoor maken we een hoge prioriteit issue aan.
+
+### Reflectie op workflows
+- Github workflow: positief, gaan we houden. Zorgt ervoor dat de code er netjes uitziet. Zou nog fijner zijn als die het automatisch doet.
+- Contributing.md: veranderingen maken code leesbaarder en meer maintainable. Misschien minder conventioneel maar wel leesbaarder en behoudt de originele SRON naamgeving.
 
 -----
