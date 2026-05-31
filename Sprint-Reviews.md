@@ -73,3 +73,22 @@ A: See below.
 **Other**
 - I let Aksinnia know that working on the website still makes sense.
 - Aksinnia requested I add https://www.linkedin.com/posts/nebula-xplorer_success-cooperation-innovation-activity-7459848749285068800-KxHk?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEbnDfwB2EftJ_9QGYLvQRCOzJ3KpGvafCg to the database.
+
+### Abeer:
+
+I show Aksinia the design that i made for the scetion mission goals.
+
+Q: Which design do you prefere to implement to the website?
+
+A: She choosed design 3 and asked me which one i think it's beter, and i told her which one and why.
+
+I Told her that i want to add an animation to the whole website that when you scroll down the content comes one bij one to the screen.
+
+Q: What do you think about adding the animation?
+
+I think maybe add it to one page to see what its look like, then we decide if we can add it to the whole website.
+
+Q: Do you have anything in mind that i can add to the website?
+
+A: For now try what you suggest then we will see.
+
