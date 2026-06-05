@@ -112,6 +112,6 @@ The client thought this was a good idea, so I will implement it.
 
 **A:** For now, I think keeping it like this is enough because of our assessment.
 
-**Q: She asked about the reveal animation that I wanted to add to the website.**
+She asked about the reveal animation that I wanted to add to the website.**
 
 I answered that I had been busy working on the satellite, but I will create it next week.
