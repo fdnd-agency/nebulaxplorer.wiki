@@ -76,19 +76,26 @@ A: See below.
 
 ### Abeer:
 
-I show Aksinia the design that i made for the scetion mission goals.
+# 05/06/2026
 
-Q: Which design do you prefere to implement to the website?
+I showed the client what I made for the Mission Goals section. The client was satisfied with what I had done. She only mentioned that she would provide a suitable image to replace the one I am currently using. I also showed her the satellite that I made.
 
-A: She choosed design 3 and asked me which one i think it's beter, and i told her which one and why.
+**Questions:**
 
-I Told her that i want to add an animation to the whole website that when you scroll down the content comes one bij one to the screen.
+**Q: Do I have to add anything else to the section?**
 
-Q: What do you think about adding the animation?
+**A:** No, I like it this way. Only change the image.
 
-I think maybe add it to one page to see what its look like, then we decide if we can add it to the whole website.
+**Q: What do you think about putting the satellite next to the text?**
 
-Q: Do you have anything in mind that i can add to the website?
+I suggested placing it on the homepage instead of using a similar image of the satellite.
 
-A: For now try what you suggest then we will see.
+The client thought this was a good idea, so I will implement it.
 
+**Q: What do you think about the satellite? Can I add more functions to it, such as zooming or auto-rotation?**
+
+**A:** For now, I think keeping it like this is enough because of our assessment.
+
+**Q: She asked about the reveal animation that I wanted to add to the website.**
+
+I answered that I had been busy working on the satellite, but I will create it next week.
