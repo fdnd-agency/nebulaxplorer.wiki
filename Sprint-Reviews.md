@@ -76,7 +76,23 @@ A: See below.
 
 ### Abeer:
 
+I show Aksinia the design that i made for the scetion mission goals.
+
+**Q: Which design do you prefere to implement to the website?**
+
+A: She choosed design 3 and asked me which one i think it's beter, and i told her which one and why. I Told her that i want to add an animation to the whole website that when you scroll down the content comes one by one to the screen.
+
+**Q: What do you think about adding the animation?**
+
+I think maybe add it to one page to see what its look like, then we decide if we can add it to the whole website.
+
+**Q: Do you have anything in mind that i can add to the website?**
+
+A: For now try what you suggest then we will see.
+
 # 05/06/2026
+
+### Abeer:
 
 I showed the client what I made for the Mission Goals section. The client was satisfied with what I had done. She only mentioned that she would provide a suitable image to replace the one I am currently using. I also showed her the satellite that I made.
 
