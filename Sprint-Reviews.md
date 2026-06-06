@@ -39,10 +39,13 @@ A: Martin and Aksinnia like the scroll rocket :)
 
 A: No, He looks fine.
 
+**Q:** Wat vindt u van het toevoegen van extra functionaliteiten aan de scroll rocket, zoals het kunnen verslepen van de rocket met de muis of het aanpassen van de richting van de rocket, zodat deze naar beneden wijst wanneer de gebruiker naar beneden scrolt?
+
+A: De opdrachtgever gaf aan dat de scroll rocket zo moet blijven, omdat deze gebaseerd is op het Hackathon-voorbeeld en dat de huidige versie al goed genoeg is.
+
 **Q: Do you have another work that has to be done?**
 
 A: No, because we're focusing on Wordpress.
-
 
 
 # 29/05/2026
