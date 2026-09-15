@@ -42,15 +42,3 @@ Dit endpoint bevat alle testimonials.
 >
 Dit endpoint wordt gebruikt om news items op te halen. 
 
-## Studentenwerk 2025-2026
-
-**Sprint 14: Lose Your Head**  
-
-* Renzo
-* Stella
-* Marcin
-* Halima
-
-[repository](https://github.com/fdnd-agency/nebulaxplorer)   
-[live site](...) 
-
