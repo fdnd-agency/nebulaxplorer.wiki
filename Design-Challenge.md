@@ -12,7 +12,10 @@ Opdracht: Ontwerp een wetenschappelijke site, gebaseerd op de style guide van SR
 - educatieve en industriële partners de kans geeft zich te profileren 
 - studenten met elkaar in contact laten blijven
 
+Er is reeds een eerste prototype gebouwd voor de website bij FDND. Ook zijn er door CMD en FDND studenten proof of concepts gemaakt tijdens een hackaton bij CMD. Deze periode gaan we het prototype naar een goed werkende release candidate brengen. 
+
 [Project board](https://github.com/orgs/fdnd-agency/projects/78/)
+
 
 # Resources
 
