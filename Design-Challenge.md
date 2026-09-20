@@ -14,10 +14,9 @@ Opdracht: Ontwerp een wetenschappelijke site, gebaseerd op de style guide van SR
 
 Er is reeds een eerste prototype gebouwd voor de website bij FDND. Ook zijn er door CMD en FDND studenten proof of concepts gemaakt tijdens een hackaton bij CMD. Deze periode gaan we het prototype naar een goed werkende release candidate brengen. 
 
-[Project board](https://github.com/orgs/fdnd-agency/projects/78/)
-
-
 # Resources
+* [Prototype](https://nebulaxplorer.dev.fdnd.nl/)
+* [Project board](https://github.com/orgs/fdnd-agency/projects/78/)
 
 ### Design
 [Nebula - Xplorer missie webpagina](https://www.sron.nl/missies/in-development/missies-in-development-nebula-xplorer/) 
@@ -28,7 +27,6 @@ Er is reeds een eerste prototype gebouwd voor de website bij FDND. Ook zijn er d
 # API Endpoints
 
 Hieronder staat een overzicht van de beschikbare Directus API endpoints en waar ze voor gebruikt worden. 
-
 
 ## Assignments
 **Endpoint**: https://fdnd-agency.directus.app/items/nebula_xplorer_vacancies
